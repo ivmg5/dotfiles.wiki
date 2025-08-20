@@ -22,6 +22,8 @@ With my config, I themed it with **Catppuccin Mocha**, keeping everything consis
 
 ## Setup
 
+Before setting up Starship, I recommend copying the entire .zshrc file from my dotfiles. In that file I include the commands needed to initialize Starship properly in Zsh.
+
 In my dotfiles the only relevant file is:
 
 * Config file: `~/.config/starship.toml`
