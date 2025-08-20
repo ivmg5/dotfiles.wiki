@@ -1,10 +1,10 @@
-# What this is
+# Welcome
 
 These are my dotfiles. Minimal where it matters, explicit where it counts. If you want control without unnecessary complexity, you might actually like this place.
 
 ---
 
-## What it works on
+## Where it works
 
 - Built and tested on macOS with Apple Silicon
 - Tuned for a 13" display
@@ -13,7 +13,7 @@ These are my dotfiles. Minimal where it matters, explicit where it counts. If yo
 
 ---
 
-## How to use it
+## How to use it safely
 
 Never clone the whole repo into your home directory. That shortcut usually creates more problems than it solves, and none of them are mine.
 
@@ -25,7 +25,7 @@ Use this flow instead:
 
 ---
 
-## How it’s organized
+## How it’s laid out
 
 Everything is written at `$HOME` level. Top level items here map to top level locations in your home directory. Paths are relative to `$HOME` unless stated otherwise.
 
@@ -37,7 +37,7 @@ Everything is written at `$HOME` level. Top level items here map to top level lo
 
 ---
 
-## Why it looks this way
+## How it’s designed
 
 - Consistent visuals using the Catppuccin palette wherever possible
 - Configs that stay minimal and legible instead of bloated
@@ -46,19 +46,19 @@ Everything is written at `$HOME` level. Top level items here map to top level lo
 
 ---
 
-## Why it exists
+## Why I made it
 
 I prefer a terminal-first workflow. It is simpler, faster, and does not fill the system with junk I never wanted. If you see it here, it is because I put it here, not because some installer thought I might like it.
 
 ---
 
-## What it contains
+## What’s inside
 
 This repository brings together the essentials of a development environment, along with small utilities that modernize traditional defaults. A few GUI applications are included where they make sense in a workflow centered on the terminal. The end result is a setup that feels cohesive, both in how it looks and in how it works.
 
 ---
 
-## How to install
+## How to set it up
 
 1. **Install Homebrew**
    Get Homebrew running first.
@@ -80,13 +80,13 @@ This repository brings together the essentials of a development environment, alo
 
 ---
 
-## Who it’s for
+## Who should care
 
 This setup is for people who are either starting out with the terminal and want it to feel modern and usable, or for developers who are tired of bloated dotfiles and prefer a lean configuration they can actually read and maintain.
 
 ---
 
-## Practical tips
+## Things to keep in mind
 
 - This is not an installer, it is a collection of plain files
 - Copy, edit, and own them as you see fit
