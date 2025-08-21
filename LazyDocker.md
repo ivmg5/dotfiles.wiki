@@ -1,5 +1,3 @@
-# LazyDocker
-
 ## How It Looks
 
 <img width="1440" height="900" alt="Screenshot 2025-08-21 at 15 33 34" src="https://github.com/user-attachments/assets/606c560e-6631-4798-9a95-3a4fc14be6dc" />
