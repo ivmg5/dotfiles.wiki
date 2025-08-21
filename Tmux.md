@@ -1,5 +1,3 @@
-# Tmux
-
 ## How It Looks
 
 <img width="1440" height="900" alt="Screenshot 2025-08-21 at 9 43 34" src="https://github.com/user-attachments/assets/bd8a699d-2242-4524-98ff-afb4df45cde1" />
