@@ -1,5 +1,3 @@
-# K9s
-
 ## How It Looks
 
 <img width="1440" height="900" alt="Screenshot 2025-08-20 at 16 47 46" src="https://github.com/user-attachments/assets/d08325d8-2fe2-493c-a06f-a1d891af91eb" />
