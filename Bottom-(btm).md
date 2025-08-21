@@ -1,5 +1,3 @@
-# Bottom (btm)
-
 ## How It Looks
 
 <img width="1440" height="900" alt="Screenshot 2025-08-21 at 14 29 29" src="https://github.com/user-attachments/assets/a1d8b2eb-27e5-4fde-a161-862b443d069a" />
