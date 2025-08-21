@@ -41,7 +41,7 @@ Plugins included (handled via `tpm`):
 
 ## Usage
 
-### Commands
+**Commands**
 
 * `tmux new-session` → create a new session
 * `tmux new-session -s mysession` → create a new session with a specific name
@@ -56,12 +56,12 @@ Plugins included (handled via `tpm`):
 * `tmux show -wg` → show global window options
 * `tmux show -g status` → view a specific option
 
-### Keyblindings
+**Keyblindings**
 
 * `Ctrl + b` → Prefix key
 * `Ctrl + o` → Rotate panes clockwise
 
-### Default Prefix
+**Default Prefix**
 
 The default prefix key is **Ctrl + b**. After pressing it:
 
@@ -147,7 +147,7 @@ The default prefix key is **Ctrl + b**. After pressing it:
 * `Option + P` → Save ALL history since pane creation (e.g. `tmux-history-...`)
 * `Option + c` → Clear everything that has passed through the pane
 
-### Command Prompt
+**Command Prompt**
 
 * `:kill-session` → Kill the current session (all windows and panes)
 * `:detach-client -a` → Detach all clients except the current one
@@ -165,7 +165,7 @@ The default prefix key is **Ctrl + b**. After pressing it:
   * Right click on window/session name → Context menu for that window/session
 * `:source ~/.tmux.conf` → Reload configuration manually
 
-### Tree Mode
+**Tree Mode**
 
 Top: tree of sessions, windows, panes.
 Bottom: preview of the selected item.
@@ -189,7 +189,7 @@ Bottom: preview of the selected item.
 * `q` → Quit tree mode
 * `0–9` and `Option + a … z` → Direct item shortcuts
 
-### Client Mode
+**Client Mode**
 
 Top: list of clients with name, session, terminal size, last use date.
 Bottom: preview of the status line.
@@ -199,7 +199,7 @@ Bottom: preview of the status line.
 * `x` → Disconnect and kill the client’s shell
 * `X` → Same as `x` but for all tagged clients
 
-### Copy Mode
+**Copy Mode**
 
 * `Space` → Start selection
 * `Enter` → Copy and exit
@@ -214,7 +214,7 @@ Bottom: preview of the status line.
 * `Ctrl + o` → Open in editor
 * `S` → Search in Google
 
-### Buffer Mode
+**Buffer Mode**
 
 * `Enter / p` → Paste selected buffer
 * `P` → Paste all tagged buffers
