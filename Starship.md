@@ -1,5 +1,3 @@
-# Starship
-
 ## How It Looks
 
 <img width="1440" height="63" alt="Screenshot 2025-08-20 at 15 31 34" src="https://github.com/user-attachments/assets/09c2a2d2-4ae0-4b4c-acd0-b6bd51674de6" />
