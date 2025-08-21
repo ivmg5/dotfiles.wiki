@@ -30,14 +30,14 @@ This file defines the flags and styles I use to customize Bottom.
 
 ## Usage
 
-### Commands:
+**Commands:**
 
 * `btm` — Start Bottom
 * `btm -h` — Quick flag overview
 * `btm --help` — Detailed information
 * `btm --enable_cache_memory` — Explicitly include cache memory usage
 
-### Inside Bottom:
+**Inside Bottom:**
 
 * `?` — Open help menu
 * `e` — Expand/collapse current widget
@@ -50,7 +50,7 @@ This file defines the flags and styles I use to customize Bottom.
 * `Ctrl+Left`, `Shift+Left`, `H`, `A` — Select widget left
 * `Ctrl+Right`, `Shift+Right`, `L`, `D` — Select widget right
 
-### Inside a Widget:
+**Inside a Widget:**
 
 * `Up`, `k` — Move up
 * `Down`, `j` — Move down
@@ -61,19 +61,19 @@ This file defines the flags and styles I use to customize Bottom.
 * `Ctrl+u` — Scroll up half a page
 * `Ctrl+d` — Scroll down half a page
 
-### Basic Mode:
+**Basic Mode:**
 
 * `Up`, `Down` — Navigate rows
 * `H`, `K` — Move across pages (Processes, Disks, Temperature)
 * `%` — Toggle memory display between percentage and total (memory section only)
 
-### In CPU, RAM & Network Graphs:
+**In CPU, RAM & Network Graphs:**
 
 * `+` — Zoom in (narrower time range)
 * `-` — Zoom out (wider time range)
 * `=` — Reset zoom to default range
 
-### In Disks:
+**In Disks:**
 
 Sort by…
 
@@ -86,14 +86,14 @@ Sort by…
 * `r` — Read per second
 * `w` — Write per second
 
-### In Temperature:
+**In Temperature:**
 
 Sort by…
 
 * `t` — Temperature
 * `s` — Sensor name
 
-### In Processes:
+**In Processes:**
 
 * `d d`, `F9` — Kill selected process
 * `P` — View full command
@@ -108,7 +108,7 @@ Sort by…
 * `p` — Sort by PID
 * `n` — Sort by Name
 
-### Inside the search subwidget (Processes):
+**Inside the search subwidget (Processes):**
 
 * `Option+c`, `F1` — Toggle case sensitivity
 * `Option+w`, `F2` — Exact word match
