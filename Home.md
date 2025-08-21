@@ -1,8 +1,4 @@
-# Welcome
-
 These are my dotfiles. Minimal where it matters, explicit where it counts. If you want control without unnecessary complexity, you might actually like this place.
-
----
 
 ## Where it works
 
@@ -10,8 +6,6 @@ These are my dotfiles. Minimal where it matters, explicit where it counts. If yo
 - Tuned for a 13" display
 - Assumes standard `$HOME` and Homebrew at `/opt/homebrew`
 - Other platforms can try their luck, backups strongly recommended
-
----
 
 ## How to use it safely
 
@@ -23,8 +17,6 @@ Use this flow instead:
 3. Create those paths on your machine and paste in the contents from the repo.
 4. Always skim the config before you drop it in. If it is about to rewrite your defaults, that is on you if you did not edit it first.
 
----
-
 ## How it’s laid out
 
 Everything is written at `$HOME` level. Top level items here map to top level locations in your home directory. Paths are relative to `$HOME` unless stated otherwise.
@@ -35,8 +27,6 @@ Everything is written at `$HOME` level. Top level items here map to top level lo
 - Some configs live inside their own folders under `$HOME`, for example `~/.sdkman/etc/config`, `~/.k9s/config.yaml`, or `~/.colima/default/colima.yaml`
 - A `~/bin/` directory exists for scripts that solved edge cases no pre-made tool seemed to cover
 
----
-
 ## How it’s designed
 
 - Consistent visuals using the Catppuccin palette wherever possible
@@ -44,19 +34,13 @@ Everything is written at `$HOME` level. Top level items here map to top level lo
 - Defaults that make sense, with comments explaining the reasoning
 - Designed to make the terminal pleasant to live in
 
----
-
 ## Why I made it
 
 I prefer a terminal-first workflow. It is simpler, faster, and does not fill the system with junk I never wanted. If you see it here, it is because I put it here, not because some installer thought I might like it.
 
----
-
 ## What’s inside
 
 This repository brings together the essentials of a development environment, along with small utilities that modernize traditional defaults. A few GUI applications are included where they make sense in a workflow centered on the terminal. The end result is a setup that feels cohesive, both in how it looks and in how it works.
-
----
 
 ## How to set it up
 
@@ -78,13 +62,9 @@ This repository brings together the essentials of a development environment, alo
 6. **Configure tools**
    Finally, set up the rest. Start with wezterm, neovim, tmux, starship, atuin, fastfetch, yazi, fzf, and colima. Then configure the rest one by one. After each step, run `exec zsh` to reload your shell. This command replaces the current shell process with a new one, so changes apply immediately without opening a new terminal.
 
----
-
 ## Who should care
 
 This setup is for people who are either starting out with the terminal and want it to feel modern and usable, or for developers who are tired of bloated dotfiles and prefer a lean configuration they can actually read and maintain.
-
----
 
 ## Things to keep in mind
 
