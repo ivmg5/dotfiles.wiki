@@ -1,5 +1,3 @@
-# Yazi
-
 ## How It Looks
 
 <img width="1440" height="900" alt="Screenshot 2025-08-20 at 15 43 37" src="https://github.com/user-attachments/assets/f53cea9b-9b93-43da-b419-d7f4e7ef27be" />
