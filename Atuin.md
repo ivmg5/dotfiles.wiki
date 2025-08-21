@@ -1,5 +1,3 @@
-# Atuin
-
 ## How It Looks
 
 <img width="1440" height="900" alt="Screenshot 2025-08-20 at 14 44 57" src="https://github.com/user-attachments/assets/07e67c43-c0a0-49e1-8802-9a60df0cb449" />
