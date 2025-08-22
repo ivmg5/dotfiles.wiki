@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-21 at 14 29 29" src="https://github.com/user-attachments/assets/a1d8b2eb-27e5-4fde-a161-862b443d069a" />
+<img width="1440" height="900" alt="Screenshot 2025-08-22 at 14 16 14" src="https://github.com/user-attachments/assets/25a57608-33e0-43c0-ad2c-79daab930315" />
 
 ## Official Repository
 
