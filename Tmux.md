@@ -1,6 +1,11 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-21 at 9 43 34" src="https://github.com/user-attachments/assets/bd8a699d-2242-4524-98ff-afb4df45cde1" />
+<img width="1440" height="900" alt="Screenshot 2025-08-22 at 14 20 50" src="https://github.com/user-attachments/assets/06d33891-f0e4-42b4-a83a-4df14a5d659d" />
+<img width="1440" height="900" alt="Screenshot 2025-08-22 at 14 23 26" src="https://github.com/user-attachments/assets/5aaa25a3-adf5-4ad4-a4f9-4d5cc52e73b1" />
+<img width="1440" height="900" alt="Screenshot 2025-08-22 at 14 25 44" src="https://github.com/user-attachments/assets/86c15e9e-ebae-4faf-b688-7abb3f5b6e3e" />
+<img width="1440" height="900" alt="Screenshot 2025-08-22 at 14 29 06" src="https://github.com/user-attachments/assets/625b7056-a48d-41e1-8879-b93c4b04fcaa" />
+<img width="1440" height="900" alt="Screenshot 2025-08-22 at 14 30 52" src="https://github.com/user-attachments/assets/6e93774d-8e3b-4a01-8819-269771626610" />
+
 
 ## Official Repository
 
