@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="400" height="471" alt="Screenshot 2025-08-27 at 11 14 40" src="https://github.com/user-attachments/assets/46ace64d-ab15-4ca4-af6f-89f20e5c6534" />
+<img width="400" height="471" alt="Eza preview 1" title="Eza preview 1" src="https://github.com/user-attachments/assets/46ace64d-ab15-4ca4-af6f-89f20e5c6534" />
 
 ## Official Repository
 
@@ -23,10 +23,10 @@ It makes browsing files in the terminal much more intuitive and pleasant compare
 
 ## Setup
 
-I recommend copying the `.zshrc` from my dotfiles first. That’s where I define the alias:
+The shared `.zshrc` defines this alias:
 
 ```bash
-alias eza='eza -T -L=10 -F --colour=always --colour-scale=all --color-scale-mode=fixed --icons=always --all -l --no-permissions --no-user --no-time --no-filesize'
+alias eza='eza -T -L=10 -F --colour=always --color-scale=all --color-scale-mode=fixed --icons=always --all -l --no-permissions --no-user --no-time --no-filesize'
 ```
 
 This alias ensures consistent output: tree view up to 10 levels deep, always colored, with icons, all files visible, and a clean format without clutter.

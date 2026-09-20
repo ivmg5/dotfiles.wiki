@@ -1,7 +1,7 @@
 ## How It Looks
 
-<img width="386" height="555" alt="Screenshot 2025-08-27 at 8 52 55" src="https://github.com/user-attachments/assets/feb96cc4-ca31-4fd4-8458-c8d3beabe8e3" />
-<img width="1440" height="900" alt="Screenshot 2025-08-27 at 8 53 23" src="https://github.com/user-attachments/assets/00da074d-fa70-4c0f-bcca-77cda89f7480" />
+<img width="386" height="555" alt="Zoxide preview 1" title="Zoxide preview 1" src="https://github.com/user-attachments/assets/feb96cc4-ca31-4fd4-8458-c8d3beabe8e3" />
+<img width="1440" height="900" alt="Zoxide preview 2" title="Zoxide preview 2" src="https://github.com/user-attachments/assets/00da074d-fa70-4c0f-bcca-77cda89f7480" />
 
 ## Official Repository
 

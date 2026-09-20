@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="468" height="63" alt="Screenshot 2025-08-22 at 14 10 55" src="https://github.com/user-attachments/assets/4522bbb6-95a1-4a56-9e15-55127cf259c1" />
+<img width="468" height="63" alt="Starship preview 1" title="Starship preview 1" src="https://github.com/user-attachments/assets/4522bbb6-95a1-4a56-9e15-55127cf259c1" />
 
 ## Official Repository
 
@@ -20,7 +20,7 @@ With my config, I themed it with **Catppuccin Mocha**, keeping everything consis
 
 ## Setup
 
-Before setting up Starship, I recommend copying the entire .zshrc file from my dotfiles. In that file I include the commands needed to initialize Starship properly in Zsh.
+The shared `.zshrc` initializes Starship in Zsh.
 
 In my dotfiles the only relevant file is:
 

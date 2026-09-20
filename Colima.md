@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-27 at 13 56 00" src="https://github.com/user-attachments/assets/8bdf7967-dde2-4a8e-8d00-4cd0a0e2b73c" />
+<img width="1440" height="900" alt="Colima preview 1" title="Colima preview 1" src="https://github.com/user-attachments/assets/8bdf7967-dde2-4a8e-8d00-4cd0a0e2b73c" />
 
 ## Official Repository
 
@@ -27,11 +27,10 @@ In my dotfiles, Colima is configured through several files:
 
 ### Recommended setup flow:
 
-1. Copy the .zshrc from my dotfiles into place.
-2. Run `colima start` once so Colima generates its default configuration files.
-3. Stop it with `colima stop`.
-4. Replace the generated `colima.yaml` with the one from my dotfiles.
-5. Run `colima start` again—Colima will now use the customized settings (CPU, memory, Kubernetes, etc.).
+1. Run `colima start` once so Colima generates its default configuration files.
+2. Stop it with `colima stop`.
+3. Replace the generated `colima.yaml` with the one from my dotfiles.
+4. Run `colima start` again—Colima will now use the customized settings (CPU, memory, Kubernetes, etc.).
 
 Once Colima is active, you can run Docker and Kubernetes commands (`docker`, `kubectl`) normally.
 

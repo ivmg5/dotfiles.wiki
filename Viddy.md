@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 16 05 15" src="https://github.com/user-attachments/assets/e2ff4ed3-f771-4416-9382-4ee9787e8a9a" />
+<img width="1440" height="900" alt="Viddy preview 1" title="Viddy preview 1" src="https://github.com/user-attachments/assets/e2ff4ed3-f771-4416-9382-4ee9787e8a9a" />
 
 ## Official Repository
 

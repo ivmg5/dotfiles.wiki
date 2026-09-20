@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="600" height="526" alt="Screenshot 2025-08-22 at 14 12 06" src="https://github.com/user-attachments/assets/f5f0e25c-f7a9-47a9-9932-01628562ae6a" />
+<img width="600" height="526" alt="Oh My Zsh preview 1" title="Oh My Zsh preview 1" src="https://github.com/user-attachments/assets/f5f0e25c-f7a9-47a9-9932-01628562ae6a" />
 
 ## Official Repository
 
@@ -26,7 +26,16 @@ The main reason I use it is the **plugins**. They add intelligent autocompletion
 
 The installation script sets up the initial Oh My Zsh environment.
 
-The second part is copying the `.zshrc` from my dotfiles, where I’ve already configured everything:
+Clone the four custom plugins expected by the shared `.zshrc`:
+
+```zsh
+git clone https://github.com/Aloxaf/fzf-tab "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/fzf-tab"
+git clone https://github.com/zsh-users/zsh-completions "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/zsh-completions"
+git clone https://github.com/zsh-users/zsh-autosuggestions "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/zsh-autosuggestions"
+git clone https://github.com/zsh-users/zsh-syntax-highlighting "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting"
+```
+
+The shared `.zshrc` enables them:
 
 Plugin list:
 
@@ -35,7 +44,7 @@ Plugin list:
   * `zsh-autosuggestions` → Inline command suggestions based on history
   * `zsh-syntax-highlighting` → Colors for valid/invalid commands as you type
 
-In short: the script gets Oh My Zsh installed, and my `.zshrc` applies all the customizations.
+It also combines completions supplied by Homebrew, Oh My Zsh, generated functions, and the tools themselves. This covers Git, GitHub CLI, Docker, kubectl, .NET, Gem, NVM, Rustup, Cargo, Go, Brew, rbenv, npm, LuaRocks, Poetry, Node, Lua, Neovim, ripgrep, fd, tmux, Yazi, Codex, SDKMAN!, Atuin, Starship, and Zoxide. Pyenv initializes its own shell integration; Rustup and Cargo completion files are generated as described on the Rustup page.
 
 ## Usage
 

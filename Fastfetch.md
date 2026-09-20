@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-26 at 17 49 12" src="https://github.com/user-attachments/assets/2bdd1940-745a-4ad5-a84f-4fc4fd9dd649" />
+<img width="1440" height="900" alt="Fastfetch preview 1" title="Fastfetch preview 1" src="https://github.com/user-attachments/assets/2bdd1940-745a-4ad5-a84f-4fc4fd9dd649" />
 
 ## Official Repository
 

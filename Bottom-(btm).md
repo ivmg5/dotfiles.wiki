@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 14 16 14" src="https://github.com/user-attachments/assets/25a57608-33e0-43c0-ad2c-79daab930315" />
+<img width="1440" height="900" alt="Bottom (btm) preview 1" title="Bottom (btm) preview 1" src="https://github.com/user-attachments/assets/25a57608-33e0-43c0-ad2c-79daab930315" />
 
 ## Official Repository
 
@@ -17,8 +17,6 @@ I used to rely on the built-in `top` command—solid, reliable, and universally 
 That’s why I switched to **bottom**: it’s lightweight, cross-platform, and brings a much richer terminal experience, widgets, colors, zoomable charts, and real-time resource views.
 
 ## Setup
-
-Before setting up Bottom, I recommend copying the entire `.zshrc` file from my dotfiles.  
 
 In my dotfiles, Bottom involves the following configuration file:
 

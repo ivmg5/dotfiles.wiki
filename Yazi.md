@@ -1,9 +1,9 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 11 54 35" src="https://github.com/user-attachments/assets/6e87ea53-f18e-4913-9ea9-35dd0d04b9c0" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 11 58 18" src="https://github.com/user-attachments/assets/ef1bcc3f-b1e1-4761-93d7-f0853e5e65fe" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 12 40 45" src="https://github.com/user-attachments/assets/1e72e151-c1e5-404d-8e3b-8f057b409430" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 14 00 59" src="https://github.com/user-attachments/assets/fbfea723-ebfc-470b-9602-c6fd7f67f588" />
+<img width="1440" height="900" alt="Yazi preview 1" title="Yazi preview 1" src="https://github.com/user-attachments/assets/6e87ea53-f18e-4913-9ea9-35dd0d04b9c0" />
+<img width="1440" height="900" alt="Yazi preview 2" title="Yazi preview 2" src="https://github.com/user-attachments/assets/ef1bcc3f-b1e1-4761-93d7-f0853e5e65fe" />
+<img width="1440" height="900" alt="Yazi preview 3" title="Yazi preview 3" src="https://github.com/user-attachments/assets/1e72e151-c1e5-404d-8e3b-8f057b409430" />
+<img width="1440" height="900" alt="Yazi preview 4" title="Yazi preview 4" src="https://github.com/user-attachments/assets/fbfea723-ebfc-470b-9602-c6fd7f67f588" />
 
 ## Official Repository
 
@@ -23,16 +23,17 @@ In short, it replaces the need to switch back to a GUI file browser. It’s more
 
 ## Setup
 
-Before setting up Yazi, I recommend copying my entire `.zshrc` from the dotfiles.
-That file defines a function so that when you exit Yazi from a directory, your shell automatically moves to that directory making the transition seamless.
+The shared `.zshrc` contains Yazi's recommended shell wrapper. It starts Yazi with a temporary `--cwd-file`, reads the last directory on exit, changes the parent shell to it, and removes the temporary file. The `yazi` alias points to this wrapper, so the behavior is automatic.
+
+`q` exits and keeps the directory selected in Yazi. `Q` exits without changing the parent shell's directory.
 
 In my dotfiles, Yazi is already configured with multiple files:
 
 * **Core configs:**
 
-  * `yazi/yazi.toml` → Manager ratios, sorting, preview width, input options, and git fetchers.
-  * `yazi/theme.toml` → Theme definition (Catppuccin Mocha).
-  * `yazi/flavors/catppuccin-mocha.yazi/flavor.toml` → Full Catppuccin Mocha color scheme.
+  * `.config/yazi/yazi.toml` → Manager ratios, sorting, preview width, input options, and git fetchers.
+  * `.config/yazi/theme.toml` → Theme definition (Catppuccin Mocha).
+  * `.config/yazi/flavors/catppuccin-mocha.yazi/flavor.toml` → Full Catppuccin Mocha color scheme.
 
 * **Plugins and setup (via `init.lua`):**
 
@@ -49,8 +50,8 @@ In my dotfiles, Yazi is already configured with multiple files:
 
 * **Extra configs:**
 
-  * `yazi/keymap.toml` → Keymap overrides and custom bindings.
-  * `yazi/package.toml` → Plugin dependencies.
+  * `.config/yazi/keymap.toml` → Keymap overrides and custom bindings.
+  * `.config/yazi/package.toml` → Plugin dependencies.
 
 With all this in place, installing Yazi and copying my dotfiles gives you a fully themed, plugin-powered setup out of the box.
 

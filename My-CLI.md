@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-25 at 19 54 00" src="https://github.com/user-attachments/assets/8ff43b6b-5bac-4a2f-bbff-a8e62ee042c3" />
+<img width="1440" height="900" alt="My CLI preview 1" title="My CLI preview 1" src="https://github.com/user-attachments/assets/8ff43b6b-5bac-4a2f-bbff-a8e62ee042c3" />
 
 ## Official Repository
 
@@ -24,9 +24,7 @@ These small touches make day-to-day database work faster, safer, and far more pl
 
 ## Setup
 
-As with other tools, I recommend copying the `.zshrc` from my dotfiles first, just to ensure everything loads properly.
-
-Then, the only file related to mycli is:
+The only file related to mycli is:
 
 ```
 ~/.myclirc

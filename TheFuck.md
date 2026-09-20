@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 19 33 58" src="https://github.com/user-attachments/assets/c450e155-cbd1-49c8-ad3e-759dd30a6dbd" />
+<img width="1440" height="900" alt="TheFuck preview 1" title="TheFuck preview 1" src="https://github.com/user-attachments/assets/c450e155-cbd1-49c8-ad3e-759dd30a6dbd" />
 
 ## Official Repository
 

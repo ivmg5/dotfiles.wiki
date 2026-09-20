@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 17 05 25" src="https://github.com/user-attachments/assets/a800d1c6-94ff-4dee-b9b6-14eecc21898e" />
+<img width="1440" height="900" alt="GPing preview 1" title="GPing preview 1" src="https://github.com/user-attachments/assets/a800d1c6-94ff-4dee-b9b6-14eecc21898e" />
 
 ## Official Repository
 

@@ -12,10 +12,11 @@ These are my dotfiles. Minimal where it matters, explicit where it counts. If yo
 Never clone the whole repo into your home directory. That shortcut usually creates more problems than it solves, and none of them are mine.
 
 Use this flow instead:
-1. Open the wiki section for the tool you want.
-2. It lists the exact files or folders you need.
-3. Create those paths on your machine and paste in the contents from the repo.
-4. Always skim the config before you drop it in. If it is about to rewrite your defaults, that is on you if you did not edit it first.
+1. Install Zsh and copy the repository's `.zshrc` before configuring individual tools. It is the shared shell layer used throughout this wiki.
+2. Open the wiki section for the tool you want.
+3. It lists the exact files or folders you need.
+4. Create those paths on your machine and paste in the contents from the repo.
+5. Always skim the config before you drop it in. If it is about to rewrite your defaults, that is on you if you did not edit it first.
 
 ## How it’s laid out
 
@@ -50,16 +51,19 @@ This repository brings together the essentials of a development environment, alo
 2. **Install Homebrew packages**
    Use the `Brewfile` from this repo to install the packages you actually want.
 
-3. **Install manually managed tools**
-   Set up the ones that need manual installation: sdkman, nvm, ohmyzsh, rustup.
+3. **Set up Zsh**
+   Make sure Zsh is your login shell, then copy `.zshrc` from the repository. It is intentionally safe to load while the remaining tools are still being installed.
 
-4. **Install packages for each manager**
+4. **Install manually managed tools**
+   Set up the ones that need manual installation: SDKMAN!, NVM, Oh My Zsh, and Rustup. Cisco Packet Tracer also needs its official installer because Homebrew does not provide a cask for it.
+
+5. **Install packages for each manager**
    Each manager (npm, pip, gem, nuget, luarocks, etc.) has its own list of packages. The corresponding wiki sections point you to the file in this repo that defines them.
 
-5. **Configure environments**
+6. **Configure environments**
    Once the managers are ready, configure your language runtimes. Create controlled environments with sdkman, pyenv, rbenv, nvm, rustup, go, dotnet, or luajit/lua to keep projects encapsulated.
 
-6. **Configure tools**
+7. **Configure tools**
    Finally, set up the rest. Start with wezterm, neovim, tmux, starship, atuin, fastfetch, yazi, fzf, and colima. Then configure the rest one by one. After each step, run `exec zsh` to reload your shell. This command replaces the current shell process with a new one, so changes apply immediately without opening a new terminal.
 
 ## Who should care

@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-25 at 20 35 30" src="https://github.com/user-attachments/assets/fc5667b0-18a6-463f-a82e-078484cd0520" />
+<img width="1440" height="900" alt="PG CLI preview 1" title="PG CLI preview 1" src="https://github.com/user-attachments/assets/fc5667b0-18a6-463f-a82e-078484cd0520" />
 
 ## Official Repository
 
@@ -25,9 +25,7 @@ It feels like using `psql` with a productivity boost, making database work faste
 
 ## Setup
 
-As with other tools, I recommend copying the `.zshrc` from my dotfiles first to avoid any issues.
-
-Then, the only file related to pgcli is:
+The only file related to pgcli is:
 
 ```
 ~/.config/pgcli/config

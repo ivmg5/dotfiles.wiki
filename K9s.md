@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-20 at 16 47 46" src="https://github.com/user-attachments/assets/d08325d8-2fe2-493c-a06f-a1d891af91eb" />
+<img width="1440" height="900" alt="K9s preview 1" title="K9s preview 1" src="https://github.com/user-attachments/assets/d08325d8-2fe2-493c-a06f-a1d891af91eb" />
 
 ## Official Repository
 
@@ -16,7 +16,7 @@ K9s is my favorite way to work with Kubernetes in the terminal. Instead of typin
 
 ## Setup
 
-Before setting up K9s, I recommend copying my .zshrc from the dotfiles. In it, K9s is already configured to use ~/.k9s as its configuration directory instead of the default Application Support path. I prefer this approach because I don’t like having app configs there. Keeping it inside ~/.k9s makes the setup cleaner and easier to manage under version control.
+The shared `.zshrc` sets `K9S_CONFIG_DIR` to `~/.k9s` instead of the default Application Support path. I prefer this because it keeps the setup cleaner and easier to manage under version control.
 
 * `~/.k9s/config.yaml` → Main configuration (refresh rate, log behavior, UI settings, thresholds, etc.)
 * `~/.k9s/skins/` → Catppuccin skins (Mocha, Macchiato, Frappe, Latte, each with normal and transparent variants).

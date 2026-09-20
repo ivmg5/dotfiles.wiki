@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-27 at 12 10 27" src="https://github.com/user-attachments/assets/619c9cae-b3f9-4f9d-bbf0-5891ba57779e" />
+<img width="1440" height="900" alt="Fd preview 1" title="Fd preview 1" src="https://github.com/user-attachments/assets/619c9cae-b3f9-4f9d-bbf0-5891ba57779e" />
 
 ## Official Repository
 
@@ -22,7 +22,7 @@ It makes searching for files and directories much smoother compared to `find`.
 
 ## Setup
 
-I recommend copying the `.zshrc` from my dotfiles first. That’s where I define the alias:
+The shared `.zshrc` defines this alias:
 
 ```bash
 alias fd='fd --hidden --no-ignore --follow --color=always --list-details'

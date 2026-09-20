@@ -1,10 +1,10 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 14 20 50" src="https://github.com/user-attachments/assets/06d33891-f0e4-42b4-a83a-4df14a5d659d" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 14 23 26" src="https://github.com/user-attachments/assets/5aaa25a3-adf5-4ad4-a4f9-4d5cc52e73b1" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 14 25 44" src="https://github.com/user-attachments/assets/86c15e9e-ebae-4faf-b688-7abb3f5b6e3e" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 14 29 06" src="https://github.com/user-attachments/assets/625b7056-a48d-41e1-8879-b93c4b04fcaa" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 14 30 52" src="https://github.com/user-attachments/assets/6e93774d-8e3b-4a01-8819-269771626610" />
+<img width="1440" height="900" alt="Tmux preview 1" title="Tmux preview 1" src="https://github.com/user-attachments/assets/06d33891-f0e4-42b4-a83a-4df14a5d659d" />
+<img width="1440" height="900" alt="Tmux preview 2" title="Tmux preview 2" src="https://github.com/user-attachments/assets/5aaa25a3-adf5-4ad4-a4f9-4d5cc52e73b1" />
+<img width="1440" height="900" alt="Tmux preview 3" title="Tmux preview 3" src="https://github.com/user-attachments/assets/86c15e9e-ebae-4faf-b688-7abb3f5b6e3e" />
+<img width="1440" height="900" alt="Tmux preview 4" title="Tmux preview 4" src="https://github.com/user-attachments/assets/625b7056-a48d-41e1-8879-b93c4b04fcaa" />
+<img width="1440" height="900" alt="Tmux preview 5" title="Tmux preview 5" src="https://github.com/user-attachments/assets/6e93774d-8e3b-4a01-8819-269771626610" />
 
 
 ## Official Repository
@@ -22,8 +22,6 @@ WezTerm’s native pane management works, but it quickly gets clunky once you’
 With plugins like tmux-resurrect, tmux-continuum, and tmux-yank, I get persistence, automation, and clipboard integration out of the box. Add the Catppuccin theme on top, and I have a clean, functional environment that makes multitasking in the terminal much easier.
 
 ## Setup
-
-Before setting up Tmux, I recommend copying the entire `.zshrc` from my dotfiles. This ensures environment variables and defaults are aligned.
 
 In my dotfiles, Tmux is already configured with Catppuccin and a set of plugins:
 
@@ -47,12 +45,14 @@ Plugins included (handled via `tpm`):
 **Commands**
 
 * `tmux new-session` → create a new session
+* `tmux new-session -s 0` → create a session named `0`
 * `tmux new-session -s mysession` → create a new session with a specific name
 * `tmux list-keys` → list all key bindings
 * `tmux list-keys -Tprefix -N` → list combinations from the prefix table
 * `tmux attach` → reattach to a session
 * `tmux attach -t mysession` → attach to a specific session
 * `tmux ls` → list active sessions
+* `tmux kill-session -a` → kill every session except the current one
 * `tmux kill-server` → completely kill tmux
 * `tmux show -s` → show server options
 * `tmux show -g` → show global session options
@@ -120,8 +120,8 @@ The default prefix key is **Ctrl + b**. After pressing it:
 * `]` → Paste the last copied text
 * `=` → Enter buffer mode
 * `f` → Prompt for text search
-* `Ctrl + s` → Save current state
-* `Ctrl + r` → Restore last saved state
+* `Ctrl + s` → Save current state with tmux-resurrect
+* `Ctrl + r` → Restore the last saved state with tmux-resurrect
 * `y` → Copy the current line to clipboard
 * `Y` → Copy the current pane’s working directory
 * `h j k l` → Move to left / down / up / right pane

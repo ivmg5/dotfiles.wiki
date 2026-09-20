@@ -1,7 +1,7 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-20 at 14 44 57" src="https://github.com/user-attachments/assets/07e67c43-c0a0-49e1-8802-9a60df0cb449" />
-<img width="1440" height="900" alt="Screenshot 2025-08-20 at 14 50 03" src="https://github.com/user-attachments/assets/1cf4bf9f-2bd8-4225-b585-5fd0e6b8390e" />
+<img width="1440" height="900" alt="Atuin preview 1" title="Atuin preview 1" src="https://github.com/user-attachments/assets/07e67c43-c0a0-49e1-8802-9a60df0cb449" />
+<img width="1440" height="900" alt="Atuin preview 2" title="Atuin preview 2" src="https://github.com/user-attachments/assets/1cf4bf9f-2bd8-4225-b585-5fd0e6b8390e" />
 
 ## Official Repository
 
@@ -21,7 +21,7 @@ This makes Atuin a great fit if you spend a lot of time in the terminal, jump be
 
 ## Setup
 
-Before setting up Atuin, I recommend copying the entire `.zshrc` from my dotfiles. In that file I include the commands that disable the default `zsh_history`, leaving Atuin as the only source of command history.
+The shared `.zshrc` disables the default `zsh_history`, leaving Atuin as the only source of command history.
 
 In my dotfiles, Atuin is already configured and themed:
 

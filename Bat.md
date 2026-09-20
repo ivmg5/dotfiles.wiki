@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-27 at 10 23 20" src="https://github.com/user-attachments/assets/c5225466-0f79-4cf2-9a5f-3a9e1e4925ce" />
+<img width="1440" height="900" alt="Bat preview 1" title="Bat preview 1" src="https://github.com/user-attachments/assets/c5225466-0f79-4cf2-9a5f-3a9e1e4925ce" />
 
 ## Official Repository
 
@@ -15,8 +15,6 @@ Everything required for bat is already included in the Brewfile, so you don’t 
 `cat` is simple and works, but it doesn’t provide much beyond showing raw text. **bat** takes it to the next level with syntax highlighting, line numbers, paging, and theming support. This makes reading files—especially code—much easier and more pleasant. It basically feels like `cat`, but with superpowers.
 
 ## Setup
-
-I recommend copying the `.zshrc` from my dotfiles first.
 
 The folder related to bat in my dotfiles is:
 

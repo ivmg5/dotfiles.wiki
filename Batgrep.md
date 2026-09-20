@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-27 at 11 10 03" src="https://github.com/user-attachments/assets/594ba16b-243d-46a7-b8f7-717ac13b59f5" />
+<img width="1440" height="900" alt="Batgrep preview 1" title="Batgrep preview 1" src="https://github.com/user-attachments/assets/594ba16b-243d-46a7-b8f7-717ac13b59f5" />
 
 ## Official Repository
 
@@ -16,7 +16,7 @@ Everything required for batgrep is already included in the Brewfile, so you donâ
 
 ## Setup
 
-I recommend copying the `.zshrc` from my dotfiles first. Thatâ€™s where I define the alias:
+The shared `.zshrc` defines this alias:
 
 ```bash
 alias batgrep='batgrep --smart-case --context=4 --color --paging=never --no-ignore --hidden --fixed-strings'

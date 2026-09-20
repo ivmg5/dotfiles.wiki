@@ -1,8 +1,8 @@
 ## How It Looks
 
-<img width="1440" height="748" alt="Screenshot 2025-08-25 at 15 46 36" src="https://github.com/user-attachments/assets/124f493e-eb69-4ac1-9d1e-3c2ca99de43e" />
+<img width="1440" height="748" alt="Git Delta preview 1" title="Git Delta preview 1" src="https://github.com/user-attachments/assets/124f493e-eb69-4ac1-9d1e-3c2ca99de43e" />
 
-<img width="1440" height="900" alt="Screenshot 2025-08-25 at 15 46 57" src="https://github.com/user-attachments/assets/5d7d9c8e-857f-4576-b27a-2070fdbc4762" />
+<img width="1440" height="900" alt="Git Delta preview 2" title="Git Delta preview 2" src="https://github.com/user-attachments/assets/5d7d9c8e-857f-4576-b27a-2070fdbc4762" />
 
 ## Official Repository
 
@@ -18,7 +18,7 @@ Reading raw `git diff` output can be overwhelming—plain text, no clear separat
 
 ## Setup
 
-Before configuring delta, I recommend copying the `.zshrc` file from my dotfiles. After that, copy my `.gitconfig`, which already contains the delta configuration.
+Copy `.gitconfig`, which already contains the Delta configuration.
 
 One thing to note: my `.gitconfig` intentionally leaves out user identity. You’ll need to add it yourself in a local config file:
 

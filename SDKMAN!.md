@@ -18,8 +18,6 @@ Managing Java, Scala, Kotlin, and other SDKs manually is a hassle: downloading, 
 
 ## Setup
 
-I recommend copying the `.zshrc` from my dotfiles first.
-
 The only file in my dotfiles related to SDKMAN! is:
 
 ```

@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-26 at 17 55 11" src="https://github.com/user-attachments/assets/ae71e7ae-dbd2-4e7c-b467-205d036a67c9" />
+<img width="1440" height="900" alt="TLDR preview 1" title="TLDR preview 1" src="https://github.com/user-attachments/assets/ae71e7ae-dbd2-4e7c-b467-205d036a67c9" />
 
 ## Official Repository
 

@@ -1,15 +1,15 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 15 17 06" src="https://github.com/user-attachments/assets/0d6f6ee9-dc53-4287-b5dd-5c8c870fc332" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 15 17 44" src="https://github.com/user-attachments/assets/59744fe4-6df6-422a-a581-d1173be636cd" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 15 18 47" src="https://github.com/user-attachments/assets/974a3e61-fb7b-401a-b8eb-b0f5d7b0d653" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 15 19 18" src="https://github.com/user-attachments/assets/7276ce2a-47d5-4fd9-a881-3a0d0a035a47" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 15 19 49" src="https://github.com/user-attachments/assets/5bbce8f1-3249-4520-ac1e-e8a20c4dd9a8" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 15 20 25" src="https://github.com/user-attachments/assets/6dc9c284-e680-4847-9c7e-3ac5fdc7ac85" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 15 21 02" src="https://github.com/user-attachments/assets/c6e82249-53fa-4053-ac92-2725eb94ed13" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 15 32 49" src="https://github.com/user-attachments/assets/493fdbfa-def6-4a10-ae64-4a49243f7f93" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 15 33 24" src="https://github.com/user-attachments/assets/28eb1718-e968-4a6f-95b5-f267be0c7026" />
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 15 33 44" src="https://github.com/user-attachments/assets/084d1c6c-a129-4ea1-8c04-230abdae26ec" />
+<img width="1440" height="900" alt="FZF preview 1" title="FZF preview 1" src="https://github.com/user-attachments/assets/0d6f6ee9-dc53-4287-b5dd-5c8c870fc332" />
+<img width="1440" height="900" alt="FZF preview 2" title="FZF preview 2" src="https://github.com/user-attachments/assets/59744fe4-6df6-422a-a581-d1173be636cd" />
+<img width="1440" height="900" alt="FZF preview 3" title="FZF preview 3" src="https://github.com/user-attachments/assets/974a3e61-fb7b-401a-b8eb-b0f5d7b0d653" />
+<img width="1440" height="900" alt="FZF preview 4" title="FZF preview 4" src="https://github.com/user-attachments/assets/7276ce2a-47d5-4fd9-a881-3a0d0a035a47" />
+<img width="1440" height="900" alt="FZF preview 5" title="FZF preview 5" src="https://github.com/user-attachments/assets/5bbce8f1-3249-4520-ac1e-e8a20c4dd9a8" />
+<img width="1440" height="900" alt="FZF preview 6" title="FZF preview 6" src="https://github.com/user-attachments/assets/6dc9c284-e680-4847-9c7e-3ac5fdc7ac85" />
+<img width="1440" height="900" alt="FZF preview 7" title="FZF preview 7" src="https://github.com/user-attachments/assets/c6e82249-53fa-4053-ac92-2725eb94ed13" />
+<img width="1440" height="900" alt="FZF preview 8" title="FZF preview 8" src="https://github.com/user-attachments/assets/493fdbfa-def6-4a10-ae64-4a49243f7f93" />
+<img width="1440" height="900" alt="FZF preview 9" title="FZF preview 9" src="https://github.com/user-attachments/assets/28eb1718-e968-4a6f-95b5-f267be0c7026" />
+<img width="1440" height="900" alt="FZF preview 10" title="FZF preview 10" src="https://github.com/user-attachments/assets/084d1c6c-a129-4ea1-8c04-230abdae26ec" />
 
 
 
@@ -34,7 +34,7 @@ On top of that, fzf integrates seamlessly with **command autocompletion**. Inste
 
 ## Setup
 
-To get everything working, I recommend copying the `.zshrc` file from my dotfiles. All the configuration, custom commands, and keybindings for fzf are already included there. No extra steps are required.
+All configuration, custom commands, and keybindings for fzf live in the shared `.zshrc`. No additional file is required.
 
 ## Usage
 

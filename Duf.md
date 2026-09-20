@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-26 at 20 15 59" src="https://github.com/user-attachments/assets/ee68dba9-8477-461f-92c4-d316b18d82d2" />
+<img width="1440" height="900" alt="Duf preview 1" title="Duf preview 1" src="https://github.com/user-attachments/assets/ee68dba9-8477-461f-92c4-d316b18d82d2" />
 
 ## Official Repository
 

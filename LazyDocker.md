@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-22 at 14 13 26" src="https://github.com/user-attachments/assets/26343371-69fe-4a17-8d2d-0917d55b1f74" />
+<img width="1440" height="900" alt="LazyDocker preview 1" title="LazyDocker preview 1" src="https://github.com/user-attachments/assets/26343371-69fe-4a17-8d2d-0917d55b1f74" />
 
 ## Official Repository
 
@@ -17,8 +17,6 @@ Managing Docker containers, images, and networks with plain CLI commands can get
 With it, I can quickly browse running containers, view logs in real time, inspect services, and manage images and volumes without memorizing complex commands. It’s lightweight, fast, and doesn’t try to replace Docker. It just makes it easier and more enjoyable to work with.
 
 ## Setup
-
-Before setting up LazyDocker, I recommend copying the entire `.zshrc` from my dotfiles. That ensures there are no conflicts and everything works as expected.
 
 In my dotfiles, only one file is directly related to LazyDocker:
 

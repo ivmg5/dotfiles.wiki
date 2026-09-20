@@ -1,6 +1,6 @@
 ## How It Looks
 
-<img width="1440" height="900" alt="Screenshot 2025-08-21 at 17 16 59" src="https://github.com/user-attachments/assets/37a2d35d-ddc0-43f1-b69f-7fd9465a6b2a" />
+<img width="1440" height="900" alt="LazyGit preview 1" title="LazyGit preview 1" src="https://github.com/user-attachments/assets/37a2d35d-ddc0-43f1-b69f-7fd9465a6b2a" />
 
 ## Official Repository
 
@@ -18,15 +18,18 @@ It gives me a clean TUI (terminal user interface) where I can stage, commit, pus
 
 ## Setup
 
-Before setting up LazyGit, I recommend copying the entire `.zshrc` from my dotfiles. That ensures there are no conflicts and everything works as expected.
-
-In my dotfiles, only one file is directly related to LazyGit:
+Two files are directly related to LazyGit:
 
 * `~/Library/Application Support/lazygit/config.yml` → Defines LazyGit’s configuration and UI preferences.
+* `~/.zshrc` → Defines the `lg` wrapper using LazyGit's official `LAZYGIT_NEW_DIR_FILE` integration.
+
+Run `lg` instead of `lazygit`. If LazyGit selects another repository directory, the wrapper reads that path after exit, changes the parent shell into it, and removes the handoff file. This works because a function can change the current shell while a child process cannot.
 
 ## Usage
 
-To explore all keybindings for LazyGit including commands, navigation shortcuts, and context-sensitive actions, you can consult the official documentation here:
+Use `lg` to launch the configured wrapper. Press `x` inside LazyGit to open context-sensitive commands and `?` to see keybindings for the current panel.
+
+To explore every keybinding, including commands, navigation shortcuts, and context-sensitive actions, consult the official documentation here:
 
 [https://github.com/jesseduffield/lazygit/blob/master/docs/keybindings/Keybindings\_en.md](https://github.com/jesseduffield/lazygit/blob/master/docs/keybindings/Keybindings_en.md)
 
