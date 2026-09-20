@@ -1,9 +1,6 @@
 ## How It Looks
 
-```console
-$ brew bundle check --file="$HOME/.config/managers/Brewfile"
-The Brewfile's dependencies are satisfied.
-```
+<img width="1440" height="900" alt="Homebrew terminal preview" title="Homebrew terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/homebrew.png" />
 
 ## Official Repository
 

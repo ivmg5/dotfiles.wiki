@@ -1,9 +1,6 @@
 ## How It Looks
 
-```console
-$ rustup show active-toolchain
-stable-aarch64-apple-darwin (default)
-```
+<img width="1440" height="900" alt="Rustup and Cargo terminal preview" title="Rustup and Cargo terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/rustup.png" />
 
 ## Official Repository
 

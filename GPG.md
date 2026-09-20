@@ -1,9 +1,6 @@
 ## How It Looks
 
-```console
-$ gpg --list-secret-keys --keyid-format=long
-sec   ed25519/<KEY_ID> ...
-```
+<img width="1440" height="900" alt="GnuPG terminal preview" title="GnuPG terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/gpg.png" />
 
 ## Official Repository
 

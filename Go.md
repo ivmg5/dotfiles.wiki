@@ -1,9 +1,6 @@
 ## How It Looks
 
-```console
-$ go env GOPATH
-/Users/you/.go
-```
+<img width="1440" height="900" alt="Go terminal preview" title="Go terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/go.png" />
 
 ## Official Repository
 

@@ -1,9 +1,6 @@
 ## How It Looks
 
-```console
-$ poetry env info --path
-/path/to/project/.venv
-```
+<img width="1440" height="900" alt="Poetry terminal preview" title="Poetry terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/poetry.png" />
 
 ## Official Repository
 

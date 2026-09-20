@@ -1,9 +1,6 @@
 ## How It Looks
 
-```console
-$ gh status
-Relevant pull requests in owner/repository
-```
+<img width="1440" height="900" alt="GitHub CLI terminal preview" title="GitHub CLI terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/github-cli.png" />
 
 ## Official Repository
 

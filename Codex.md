@@ -1,11 +1,6 @@
 ## How It Looks
 
-```console
-$ codex
-╭────────────────────────────────────────╮
-│ Ask Codex to work in the current folder │
-╰────────────────────────────────────────╯
-```
+<img width="1440" height="900" alt="Codex CLI terminal preview" title="Codex CLI terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/codex.png" />
 
 ## Official Repository
 

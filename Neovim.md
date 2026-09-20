@@ -1,10 +1,6 @@
 ## How It Looks
 
-```console
-$ nvim
-                  Neovim
-        Find File · Recent Files · Grep Text
-```
+<img width="1440" height="900" alt="Neovim dashboard preview" title="Neovim dashboard preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/neovim.png" />
 
 ## Official Repository
 

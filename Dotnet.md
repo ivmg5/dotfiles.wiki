@@ -1,10 +1,6 @@
 ## How It Looks
 
-```console
-$ dotnet tool list --local
-Package Id      Version      Commands
-csharpier       1.1.1        csharpier
-```
+<img width="1440" height="900" alt=".NET and NuGet terminal preview" title=".NET and NuGet terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/dotnet.png" />
 
 ## Official Repository
 

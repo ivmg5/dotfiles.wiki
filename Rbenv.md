@@ -1,10 +1,6 @@
 ## How It Looks
 
-```console
-$ rbenv versions
-  system
-* 3.x.x (set by /path/to/project/.ruby-version)
-```
+<img width="1440" height="900" alt="Rbenv, Ruby, and Gem terminal preview" title="Rbenv, Ruby, and Gem terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/rbenv.png" />
 
 ## Official Repository
 

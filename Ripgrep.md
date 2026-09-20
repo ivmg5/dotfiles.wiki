@@ -1,10 +1,6 @@
 ## How It Looks
 
-```console
-$ rg "TODO" .
-src/app.lua
-18:-- TODO: handle empty input
-```
+<img width="1440" height="900" alt="Ripgrep terminal preview" title="Ripgrep terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/ripgrep.png" />
 
 ## Official Repository
 

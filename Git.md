@@ -1,9 +1,6 @@
 ## How It Looks
 
-```console
-$ git log --oneline --decorate -3
-a1b2c3d (HEAD -> main) docs: explain the setup
-```
+<img width="1440" height="900" alt="Git terminal preview" title="Git terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/git.png" />
 
 ## Official Repository
 

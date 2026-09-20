@@ -1,11 +1,6 @@
 ## How It Looks
 
-```console
-$ lua5.1 -v
-LuaJIT 2.1.x
-$ luarocks list
-argparse  jsregexp  luacheck  luafilesystem
-```
+<img width="1440" height="900" alt="LuaJIT and LuaRocks terminal preview" title="LuaJIT and LuaRocks terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/lua.png" />
 
 ## Official Repository
 

@@ -1,12 +1,6 @@
 ## How It Looks
 
-```console
-┌ 1: dotfiles ───────────────────────── CPU · RAM · 12:34 ┐
-│                                                        │
-│  A GPU-accelerated terminal with a Catppuccin UI.      │
-│                                                        │
-└────────────────────────────────────────────────────────┘
-```
+<img width="1440" height="900" alt="WezTerm terminal preview" title="WezTerm terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/wezterm.png" />
 
 ## Official Repository
 
