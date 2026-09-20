@@ -1,8 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Atuin preview 1" title="Atuin preview 1" src="https://github.com/user-attachments/assets/07e67c43-c0a0-49e1-8802-9a60df0cb449" />
-<img width="1440" height="900" alt="Atuin preview 2" title="Atuin preview 2" src="https://github.com/user-attachments/assets/1cf4bf9f-2bd8-4225-b585-5fd0e6b8390e" />
-
 ## Official Repository
 
 [https://github.com/atuinsh/atuin](https://github.com/atuinsh/atuin)

@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Ripgrep terminal preview" title="Ripgrep terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/ripgrep.png" />
-
 ## Official Repository
 
 [https://github.com/BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)

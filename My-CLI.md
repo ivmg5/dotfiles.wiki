@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="My CLI preview 1" title="My CLI preview 1" src="https://github.com/user-attachments/assets/8ff43b6b-5bac-4a2f-bbff-a8e62ee042c3" />
-
 ## Official Repository
 
 [https://www.mycli.net/](https://www.mycli.net/)

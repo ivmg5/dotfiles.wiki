@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Bottom (btm) preview 1" title="Bottom (btm) preview 1" src="https://github.com/user-attachments/assets/25a57608-33e0-43c0-ad2c-79daab930315" />
-
 ## Official Repository
 
 [https://github.com/ClementTsang/bottom](https://github.com/ClementTsang/bottom)

@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="GPing preview 1" title="GPing preview 1" src="https://github.com/user-attachments/assets/a800d1c6-94ff-4dee-b9b6-14eecc21898e" />
-
 ## Official Repository
 
 [https://github.com/orf/gping](https://github.com/orf/gping)

@@ -1,9 +1,3 @@
-## How It Looks
-
-<img width="1440" height="748" alt="Git Delta preview 1" title="Git Delta preview 1" src="https://github.com/user-attachments/assets/124f493e-eb69-4ac1-9d1e-3c2ca99de43e" />
-
-<img width="1440" height="900" alt="Git Delta preview 2" title="Git Delta preview 2" src="https://github.com/user-attachments/assets/5d7d9c8e-857f-4576-b27a-2070fdbc4762" />
-
 ## Official Repository
 
 [https://github.com/dandavison/delta](https://github.com/dandavison/delta)

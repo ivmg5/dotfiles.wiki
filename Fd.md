@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Fd preview 1" title="Fd preview 1" src="https://github.com/user-attachments/assets/619c9cae-b3f9-4f9d-bbf0-5891ba57779e" />
-
 ## Official Repository
 
 [https://github.com/sharkdp/fd](https://github.com/sharkdp/fd)

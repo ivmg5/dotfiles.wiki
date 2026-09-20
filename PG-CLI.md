@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="PG CLI preview 1" title="PG CLI preview 1" src="https://github.com/user-attachments/assets/fc5667b0-18a6-463f-a82e-078484cd0520" />
-
 ## Official Repository
 
 [https://www.pgcli.com/](https://www.pgcli.com/)

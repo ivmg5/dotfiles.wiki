@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="K9s preview 1" title="K9s preview 1" src="https://github.com/user-attachments/assets/d08325d8-2fe2-493c-a06f-a1d891af91eb" />
-
 ## Official Repository
 
 [https://github.com/derailed/k9s](https://github.com/derailed/k9s)

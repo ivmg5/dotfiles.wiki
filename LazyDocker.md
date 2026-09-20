@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="LazyDocker preview 1" title="LazyDocker preview 1" src="https://github.com/user-attachments/assets/26343371-69fe-4a17-8d2d-0917d55b1f74" />
-
 ## Official Repository
 
 [https://github.com/jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker)

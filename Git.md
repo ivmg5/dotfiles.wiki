@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Git terminal preview" title="Git terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/git.png" />
-
 ## Official Repository
 
 [https://github.com/git/git](https://github.com/git/git)

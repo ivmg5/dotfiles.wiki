@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Bat preview 1" title="Bat preview 1" src="https://github.com/user-attachments/assets/c5225466-0f79-4cf2-9a5f-3a9e1e4925ce" />
-
 ## Official Repository
 
 [https://github.com/sharkdp/bat](https://github.com/sharkdp/bat)

@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Neovim dashboard preview" title="Neovim dashboard preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/neovim.png" />
-
 ## Official Repository
 
 [https://github.com/neovim/neovim](https://github.com/neovim/neovim)

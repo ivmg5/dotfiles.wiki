@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="400" height="471" alt="Eza preview 1" title="Eza preview 1" src="https://github.com/user-attachments/assets/46ace64d-ab15-4ca4-af6f-89f20e5c6534" />
-
 ## Official Repository
 
 [https://github.com/eza-community/eza](https://github.com/eza-community/eza)

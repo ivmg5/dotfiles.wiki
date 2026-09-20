@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="NVM, Node.js, and npm terminal preview" title="NVM, Node.js, and npm terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/nvm.png" />
-
 ## Official Repository
 
 [https://github.com/nvm-sh/nvm](https://github.com/nvm-sh/nvm)

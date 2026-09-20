@@ -1,10 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Yazi preview 1" title="Yazi preview 1" src="https://github.com/user-attachments/assets/6e87ea53-f18e-4913-9ea9-35dd0d04b9c0" />
-<img width="1440" height="900" alt="Yazi preview 2" title="Yazi preview 2" src="https://github.com/user-attachments/assets/ef1bcc3f-b1e1-4761-93d7-f0853e5e65fe" />
-<img width="1440" height="900" alt="Yazi preview 3" title="Yazi preview 3" src="https://github.com/user-attachments/assets/1e72e151-c1e5-404d-8e3b-8f057b409430" />
-<img width="1440" height="900" alt="Yazi preview 4" title="Yazi preview 4" src="https://github.com/user-attachments/assets/fbfea723-ebfc-470b-9602-c6fd7f67f588" />
-
 ## Official Repository
 
 [https://github.com/sxyazi/yazi](https://github.com/sxyazi/yazi)

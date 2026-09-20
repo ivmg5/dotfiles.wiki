@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt=".NET and NuGet terminal preview" title=".NET and NuGet terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/dotnet.png" />
-
 ## Official Repository
 
 [https://github.com/dotnet/sdk](https://github.com/dotnet/sdk)

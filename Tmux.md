@@ -1,12 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Tmux preview 1" title="Tmux preview 1" src="https://github.com/user-attachments/assets/06d33891-f0e4-42b4-a83a-4df14a5d659d" />
-<img width="1440" height="900" alt="Tmux preview 2" title="Tmux preview 2" src="https://github.com/user-attachments/assets/5aaa25a3-adf5-4ad4-a4f9-4d5cc52e73b1" />
-<img width="1440" height="900" alt="Tmux preview 3" title="Tmux preview 3" src="https://github.com/user-attachments/assets/86c15e9e-ebae-4faf-b688-7abb3f5b6e3e" />
-<img width="1440" height="900" alt="Tmux preview 4" title="Tmux preview 4" src="https://github.com/user-attachments/assets/625b7056-a48d-41e1-8879-b93c4b04fcaa" />
-<img width="1440" height="900" alt="Tmux preview 5" title="Tmux preview 5" src="https://github.com/user-attachments/assets/6e93774d-8e3b-4a01-8819-269771626610" />
-
-
 ## Official Repository
 
 [https://github.com/tmux/tmux](https://github.com/tmux/tmux)

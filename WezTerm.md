@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="WezTerm terminal preview" title="WezTerm terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/wezterm.png" />
-
 ## Official Repository
 
 [https://github.com/wez/wezterm](https://github.com/wez/wezterm)

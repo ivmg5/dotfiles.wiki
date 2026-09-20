@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Rbenv, Ruby, and Gem terminal preview" title="Rbenv, Ruby, and Gem terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/rbenv.png" />
-
 ## Official Repository
 
 [https://github.com/rbenv/rbenv](https://github.com/rbenv/rbenv)

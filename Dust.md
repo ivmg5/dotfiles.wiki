@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Dust preview 1" title="Dust preview 1" src="https://github.com/user-attachments/assets/9ee206f9-5322-4be0-8b06-e7b435a00f73" />
-
 ## Official Repository
 
 [https://github.com/bootandy/dust](https://github.com/bootandy/dust)

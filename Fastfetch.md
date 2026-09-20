@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Fastfetch preview 1" title="Fastfetch preview 1" src="https://github.com/user-attachments/assets/2bdd1940-745a-4ad5-a84f-4fc4fd9dd649" />
-
 ## Official Repository
 
 [https://github.com/fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch)

@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="600" height="526" alt="Oh My Zsh preview 1" title="Oh My Zsh preview 1" src="https://github.com/user-attachments/assets/f5f0e25c-f7a9-47a9-9932-01628562ae6a" />
-
 ## Official Repository
 
 [https://github.com/ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh)

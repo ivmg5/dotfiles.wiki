@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Batman colorized manual preview" title="Batman colorized manual preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/batman.png" />
-
 ## Official Repository
 
 [https://github.com/eth-p/bat-extras](https://github.com/eth-p/bat-extras)

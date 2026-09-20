@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="HTTPie preview 1" title="HTTPie preview 1" src="https://github.com/user-attachments/assets/d6b8f659-29fa-4576-83ef-2d4fc43c644e" />
-
 ## Official Repository
 
 [https://github.com/httpie/cli](https://github.com/httpie/cli)

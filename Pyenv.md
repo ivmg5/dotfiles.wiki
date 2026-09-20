@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Pyenv and pip terminal preview" title="Pyenv and pip terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/pyenv.png" />
-
 ## Official Repository
 
 - [pyenv](https://github.com/pyenv/pyenv)

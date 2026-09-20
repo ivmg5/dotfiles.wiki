@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="LazyGit preview 1" title="LazyGit preview 1" src="https://github.com/user-attachments/assets/37a2d35d-ddc0-43f1-b69f-7fd9465a6b2a" />
-
 ## Official Repository
 
 [https://github.com/jesseduffield/lazygit](https://github.com/jesseduffield/lazygit)

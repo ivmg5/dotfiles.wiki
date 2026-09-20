@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Batgrep preview 1" title="Batgrep preview 1" src="https://github.com/user-attachments/assets/594ba16b-243d-46a7-b8f7-717ac13b59f5" />
-
 ## Official Repository
 
 [https://github.com/eth-p/bat-extras](https://github.com/eth-p/bat-extras)

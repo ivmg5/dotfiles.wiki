@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="468" height="63" alt="Starship preview 1" title="Starship preview 1" src="https://github.com/user-attachments/assets/4522bbb6-95a1-4a56-9e15-55127cf259c1" />
-
 ## Official Repository
 
 [https://github.com/starship/starship](https://github.com/starship/starship)

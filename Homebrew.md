@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Homebrew terminal preview" title="Homebrew terminal preview" src="https://raw.githubusercontent.com/wiki/ivmg5/dotfiles/images/homebrew.png" />
-
 ## Official Repository
 
 [https://github.com/Homebrew/brew](https://github.com/Homebrew/brew)

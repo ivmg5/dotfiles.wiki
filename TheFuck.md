@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="TheFuck preview 1" title="TheFuck preview 1" src="https://github.com/user-attachments/assets/c450e155-cbd1-49c8-ad3e-759dd30a6dbd" />
-
 ## Official Repository
 
 [https://github.com/nvbn/thefuck](https://github.com/nvbn/thefuck)

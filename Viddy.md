@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Viddy preview 1" title="Viddy preview 1" src="https://github.com/user-attachments/assets/e2ff4ed3-f771-4416-9382-4ee9787e8a9a" />
-
 ## Official Repository
 
 [https://github.com/sachaos/viddy](https://github.com/sachaos/viddy)

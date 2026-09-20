@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Duf preview 1" title="Duf preview 1" src="https://github.com/user-attachments/assets/ee68dba9-8477-461f-92c4-d316b18d82d2" />
-
 ## Official Repository
 
 [https://github.com/muesli/duf](https://github.com/muesli/duf)

@@ -1,7 +1,3 @@
-## How It Looks
-
-<img width="1440" height="900" alt="Colima preview 1" title="Colima preview 1" src="https://github.com/user-attachments/assets/8bdf7967-dde2-4a8e-8d00-4cd0a0e2b73c" />
-
 ## Official Repository
 
 [https://github.com/abiosoft/colima](https://github.com/abiosoft/colima)
